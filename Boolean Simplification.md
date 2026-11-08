@@ -47,7 +47,7 @@ How do we find the PoS from the truth table?
 1. Find the all the terms where the function output was 0
 2. Find the DeMorgan's inverse of these terms
 3. Multiply those terms together
-<!--SR:!2026-11-07,2,230-->
+<!--SR:!2026-11-13,5,230-->
 
 How do we convert between SoP and PoS?
 ?

@@ -15,7 +15,7 @@ What kind of spin does an electron have?
 ?
 Spin-1/2 particle
 It has an intrinsic angular momentum
-<!--SR:!2026-11-07,5,230-->
+<!--SR:!2026-11-21,13,230-->
 
 What is the formula for the intrinsic angular momentum for an electron?
 ?
@@ -23,7 +23,7 @@ $$
 \frac{\hbar}{2} \\[13pt]
 \hbar = \frac{h}{2\pi}
 $$
-<!--SR:!2026-11-06,2,210-->
+<!--SR:!2026-11-10,2,190-->
 
 What is the equation of force in an electric field?
 ?
@@ -43,7 +43,7 @@ Electric fields describe the force experience by a stationary electrically charg
 What is the definition for a magnetic field?
 ?
 Magnetic fields describe the force experienced by a moving charged particle in space
-<!--SR:!2026-11-08,5,230-->
+<!--SR:!2026-11-21,13,230-->
 
 What is the equation of force in a magnetic field?
 ?
@@ -77,7 +77,7 @@ The resultant force is perpendicular to B and v.
 What does coulomb's law describe?
 ?
 It describes the electrostatic interaction between two charged particles.
-<!--SR:!2026-11-08,4,190--> 
+<!--SR:!2026-11-15,7,190--> 
 
 What is the equation for Coulomb's Law?
 ?
@@ -91,7 +91,7 @@ Where, k is a constant,
 $$
 k = 8.99 \times10^9Nm^2/c^2
 $$
-<!--SR:!2026-11-06,2,190-->
+<!--SR:!2026-11-12,4,190-->
 
 
 What can electric fields be used to do to electrons?
@@ -108,7 +108,7 @@ What is one of the first themes of Quantum Theory?
 ?
 Everything can be quantised.
 light, energy, momentum, electric charge
-<!--SR:!2026-11-08,5,230-->
+<!--SR:!2026-11-19,11,230-->
 
 
 What is the second theme of Quantum Theory? Relating to the position of particles
@@ -130,7 +130,7 @@ Ground state
 When an electron's energy level changes, what changes about it's position?
 ?
 It's wavefunction changes
-<!--SR:!2026-11-06,2,210-->
+<!--SR:!2026-11-12,4,210-->
 
 Fermions are one of the two primary classes of subatomic particles, what is the other type?
 ?
@@ -145,7 +145,7 @@ Fermions.
 What are the specific quantum properties that fermions have?
 ?
 Fermi-Dirac statistics
-<!--SR:!2026-11-08,4,210-->
+<!--SR:!2026-11-16,8,210-->
 
 What is the Pauli Exclusion Principle?
 ?
@@ -159,7 +159,7 @@ What is the principle that says no fermions can occupy the same quantum states s
 The Pauli Exclusion Principle
 Two electrons in  an atom, for example, cannot have the same set of quantum numbers
 Consequently, they occupy different electron orbital or energy levels
-<!--SR:!2026-11-07,5,230-->
+<!--SR:!2026-11-20,12,230-->
 
 What are the quantum numbers in order?
 Principle, Angular, Magnetic, Spin
@@ -172,12 +172,12 @@ The main energy level or shell in which the electron resides, larger values corr
 What is the angular quantum number?
 ?
 Represents the shape or subshell of an electron's orbital
-<!--SR:!2026-11-06,1,130-->
+<!--SR:!2026-11-10,2,150-->
 
 What is the magnetic quantum number?
 ?
 The orientation of the orbital in space
-<!--SR:!2026-11-06,1,150-->
+<!--SR:!2026-11-10,2,150-->
 
 What is the spin quantum number?
 ?
@@ -194,7 +194,7 @@ What is the formula for the Fermi-Dirac statistics function?
 $$
 f(E) = \frac{1}{e^{\frac{(E - E_F)}{kT}} + 1}
 $$
-<!--SR:!2026-11-07,5,230-->
+<!--SR:!2026-11-10,2,190-->
 
 In the Fermi-Dirac function, what is f(E) if E == E_F, for T>0?
 ?
@@ -213,12 +213,12 @@ $$£
 In the Fermi-Dirac function, what happens to f(E) when E < E_F?
 ?
 f(E) -> 1, the state is essentially full
-<!--SR:!2026-11-07,2,210-->
+<!--SR:!2026-11-12,4,210-->
 
 In the Fermi-Dirac function, what happens to f(E) when E > E_F?
 ?
 f(E) -> 0, the state is essentially unoccupied
-<!--SR:!2026-11-07,2,190--> 
+<!--SR:!2026-11-10,2,170--> 
 
 In the Fermi-Dirac function, what does the graph look like when T = 0?
 ?

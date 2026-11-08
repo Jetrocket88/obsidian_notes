@@ -79,7 +79,7 @@ What is the equation for the capacitance of a capacitor involving the area betwe
 $$
 C = \frac{\varepsilon_0\varepsilon_rA}{d}
 $$
-<!--SR:!2026-11-07,5,230-->
+<!--SR:!2026-11-23,15,250-->
 
 What is the equation for the charge stored in a capacitor? (steady state)
 ?
@@ -93,21 +93,21 @@ What is the time sensitive equation for the current flowing through a capacitor?
 $$
 i = C \frac{dv}{dt}
 $$
-<!--SR:!2026-11-07,5,230-->
+<!--SR:!2026-11-24,16,250-->
 
 What is the equation for total capacitance of capacitors connected in series?
 ?
 $$
 \frac{1}{C_S} = \frac{1}{C_1} + \frac{1}{C_2} +\frac{1}{C_3} + \dots
 $$
-<!--SR:!2026-11-08,8,250-->
+<!--SR:!2026-12-05,27,270-->
 
 What is the equation for total capacitance of capacitors connected in parallel?
 ?
 $$
 C_p = C_1 + C_2 + C_3 + \dots
 $$
-<!--SR:!2026-11-08,8,250-->
+<!--SR:!2026-11-28,20,250-->
 
 What is one of the special properties of capacitors connected in series?
 ?
@@ -121,7 +121,7 @@ $$
 What is one of the special properties of capacitors connected in parallel?
 ?
 The capacitors all have the same rate of change of voltage (total voltage is the same in parallel branches)
-<!--SR:!2026-11-08,8,250-->
+<!--SR:!2026-12-06,28,270-->
 
 What is the difference between the capacitor voltage division equation and the resistance voltage
 division equation? Only when the capacitors all start with the same stored charge (equal or none)
@@ -136,7 +136,7 @@ What does it mean for a capacitor circuit to be "steady state?"
 ?
 This happens when the capacitor voltage has settled to a constant value and transient current has
 decayed to zero. Capital letters are used to represent steady state levels, as well as DC quantities.
-<!--SR:!2026-11-07,5,230-->
+<!--SR:!2026-11-25,17,250-->
 
 What is the convention for writing time varying quantities?
 ?
@@ -159,13 +159,13 @@ When there is no voltage drop, there is no current flow.
 When there are rapidly changing voltages, how does a capacitor behave?
 ?
 Like a short circuit (high current, low resistance)
-<!--SR:!2026-11-07,7,250--> 
+<!--SR:!2026-12-02,24,270--> 
 
 Once the capacitor has fully charged, what state is it said to be in?
 ?
 Steady state, with a constant change of voltage, so no current. Effectively an open circuit.
 Capacitor behaves like an open-circuit to DC (constant voltage)
-<!--SR:!2026-11-07,5,230-->
+<!--SR:!2026-11-24,16,250-->
 
 
 
