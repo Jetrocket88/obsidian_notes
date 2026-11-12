@@ -86,7 +86,7 @@ What is the equation for the charge stored in a capacitor? (steady state)
 $$
 Q = CV
 $$
-<!--SR:!2026-11-10,10,270-->
+<!--SR:!2026-11-17,5,250-->
 
 What is the time sensitive equation for the current flowing through a capacitor?
 ?
@@ -115,7 +115,7 @@ The capacitors all charge at the same rate (current in a series circuit is the s
 $$
 q = C_1v_1 = C_2v_2 = C_3v_3
 $$
-<!--SR:!2026-11-09,9,250-->
+<!--SR:!2026-12-04,22,250-->
 
 
 What is one of the special properties of capacitors connected in parallel?
@@ -130,7 +130,7 @@ The capacitor voltage division equation is the same, but all the values of capac
 $$
 V_n = V_S \frac{1/C_n}{1/C_1 + 1/C_2 + \dots}
 $$
-<!--SR:!2026-11-09,9,250-->
+<!--SR:!2026-12-06,24,250-->
 
 What does it mean for a capacitor circuit to be "steady state?"
 ?
@@ -145,7 +145,7 @@ $$
 	Q = CV \\[13pt]
 	q = Cv
 $$
-<!--SR:!2026-11-11,11,270-->
+<!--SR:!2026-12-23,41,290-->
 
 When does current flow through a capacitor? How does it act when there is no voltage drop? why?
 ?
@@ -154,7 +154,7 @@ $$
 i = C\frac{dv}{dt}
 $$
 When there is no voltage drop, there is no current flow.
-<!--SR:!2026-11-12,9,250-->
+<!--SR:!2026-12-05,23,250-->
 
 When there are rapidly changing voltages, how does a capacitor behave?
 ?

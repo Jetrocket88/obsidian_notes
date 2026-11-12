@@ -8,13 +8,17 @@
         "type": "tabs",
         "children": [
           {
-            "id": "95b05da5e4e793c6",
+            "id": "60fee5d1e27ead80",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "Multiple Terminal Devices.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "Multiple Terminal Devices"
             }
           }
         ]
@@ -196,17 +200,24 @@
       "obsidian-spaced-repetition:Review flashcards": false
     }
   },
-  "active": "291e66f951798310",
+  "active": "60fee5d1e27ead80",
   "lastOpenFiles": [
+    "Attachments/Pasted image 20261112173910.png",
+    "Attachments/Pasted image 20261112173905.png",
+    "Attachments/Pasted image 20261112173654.png",
+    "Attachments/Pasted image 20261112173634.png",
+    "Attachments/Pasted image 20261112173616.png",
+    "Transient Analysis.md",
+    "Tutorial Sheet 2.md",
+    "Common Forms.md",
+    "Boolean Simplification.md",
+    "Multiple Terminal Devices.md",
     "Parity and Errors.md",
     "Addition and Subtraction.md",
-    "Boolean Simplification.md",
-    "Common Forms.md",
     "Digital Electronics.md",
     "Initial Overview.md",
     "Microprocessors & Microcontrollers.md",
     "Rotations.md",
-    "Transient Analysis.md",
     "Kirchhoff's laws.md",
     "Metals, Semiconductors and Insulators.md",
     "Photons and Electrons.md",
@@ -221,19 +232,12 @@
     "Inductors.md",
     "Intro to Energy Systems.md",
     "Maximum Power Theorem.md",
-    "Op-Amp.md",
     "Attachments/Pasted image 20261016162124.png",
     "Attachments/Pasted image 20261016162026.png",
-    "Tutorial Sheet 2.md",
-    "Test.md",
     "Attachments/Pasted image 20261015104235.png",
     "Attachments/Pasted image 20261015103957.png",
     "Attachments/Pasted image 20261015103923.png",
     "Attachments/Pasted image 20261015103350.png",
-    "Attachments/Pasted image 20261015102921.png",
-    "Attachments/Screenshot 2026-10-14 163557.png",
-    "Attachments/Pasted image 20261014162836.png",
-    "Attachments/Pasted image 20261015102026.png",
     "Attachments"
   ]
 }

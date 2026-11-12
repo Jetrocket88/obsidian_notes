@@ -9,7 +9,7 @@ They are shared
 Electrons have a low mass, how does this affect their movement?
 ?
 They can be accelerated easily with applied force.
-<!--SR:!2026-11-11,8,250-->
+<!--SR:!2026-12-02,20,250-->
 
 What kind of spin does an electron have?
 ?
@@ -23,7 +23,7 @@ $$
 \frac{\hbar}{2} \\[13pt]
 \hbar = \frac{h}{2\pi}
 $$
-<!--SR:!2026-11-10,2,190-->
+<!--SR:!2026-11-16,4,190-->
 
 What is the equation of force in an electric field?
 ?
@@ -33,12 +33,12 @@ $$
 F Force (N)
 q charge (c)
 E electric field
-<!--SR:!2026-11-09,4,190--> 
+<!--SR:!2026-11-21,9,190--> 
 
 What is the definition for an electric field?
 ?
 Electric fields describe the force experience by a stationary electrically charged particle in space.
-<!--SR:!2026-11-09,4,190-->
+<!--SR:!2026-11-21,9,190-->
 
 What is the definition for a magnetic field?
 ?
@@ -56,7 +56,7 @@ B is the magnetic field
 v is speed (m/s)
 theta is the angle between the velocity and the magnetic field
 The resultant force is perpendicular to v and B
-<!--SR:!2026-11-09,5,230-->
+<!--SR:!2026-11-15,3,210-->
 
 What does theta represent in this equation?
 $$
@@ -64,7 +64,7 @@ F = qvB\sin(\theta)
 $$
 ?
 theta is the angle between the velocity and the magnetic field (v and B)
-<!--SR:!2026-11-09,4,210-->
+<!--SR:!2026-11-19,7,210-->
 
 What is the angle between the resultant force of this equation?
 $$
@@ -72,7 +72,7 @@ F = qvB\sin(\theta)
 $$
 ?
 The resultant force is perpendicular to B and v.
-<!--SR:!2026-11-10,6,230-->
+<!--SR:!2026-11-26,14,230-->
 
 What does coulomb's law describe?
 ?
@@ -91,18 +91,18 @@ Where, k is a constant,
 $$
 k = 8.99 \times10^9Nm^2/c^2
 $$
-<!--SR:!2026-11-12,4,190-->
+<!--SR:!2026-11-20,8,190-->
 
 
 What can electric fields be used to do to electrons?
 ?
 Accelerate them
-<!--SR:!2026-11-10,7,250-->
+<!--SR:!2026-11-30,18,250-->
 
 What can magnetic fields be used to do to electrons?
 ?
 Deflect them
-<!--SR:!2026-11-11,8,250-->
+<!--SR:!2026-12-01,19,250-->
 
 What is one of the first themes of Quantum Theory?
 ?
@@ -115,32 +115,32 @@ What is the second theme of Quantum Theory? Relating to the position of particle
 ?
 At the atomic level, we don't 'know' where anything is, only the probability that it might exist at
 that certain space.
-<!--SR:!2026-11-10,7,250-->
+<!--SR:!2026-11-14,2,230-->
 
 What is the name of the function that tells us where a particle might be?
 ?
 The wavefunction
-<!--SR:!2026-11-11,8,250-->
+<!--SR:!2026-12-01,19,250-->
 
 What is the name of the state of minimum energy an electron can have?
 ?
 Ground state
-<!--SR:!2026-11-11,8,250-->
+<!--SR:!2026-12-10,28,270-->
 
 When an electron's energy level changes, what changes about it's position?
 ?
 It's wavefunction changes
-<!--SR:!2026-11-12,4,210-->
+<!--SR:!2026-11-19,7,210-->
 
 Fermions are one of the two primary classes of subatomic particles, what is the other type?
 ?
 bosons.
-<!--SR:!2026-11-12,9,250-->
+<!--SR:!2026-12-05,23,250-->
 
 Bosons are one of the two primary classes of subatomic particles, what is the other type?
 ?
 Fermions.
-<!--SR:!2026-11-12,9,250-->
+<!--SR:!2026-12-05,23,250-->
 
 What are the specific quantum properties that fermions have?
 ?
@@ -152,7 +152,7 @@ What is the Pauli Exclusion Principle?
 No two identical fermions can occupy the same quantum state simultaneously.
 Two electrons in  an atom, for example, cannot have the same set of quantum numbers
 Consequently, they occupy different electron orbital or energy levels
-<!--SR:!2026-11-10,5,230-->
+<!--SR:!2026-11-24,12,230-->
 
 What is the principle that says no fermions can occupy the same quantum states simultaneously?
 ?
@@ -167,34 +167,34 @@ Principle, Angular, Magnetic, Spin
 What is the principle quantum number?
 ?
 The main energy level or shell in which the electron resides, larger values correspond with being further from the nucleus.
-<!--SR:!2026-11-10,7,250-->
+<!--SR:!2026-11-16,4,230-->
 
 What is the angular quantum number?
 ?
 Represents the shape or subshell of an electron's orbital
-<!--SR:!2026-11-10,2,150-->
+<!--SR:!2026-11-15,3,150-->
 
 What is the magnetic quantum number?
 ?
 The orientation of the orbital in space
-<!--SR:!2026-11-10,2,150-->
+<!--SR:!2026-11-15,3,150-->
 
 What is the spin quantum number?
 ?
 The intrinsic angular momentum or 'spin' of an electron, one of two possible spin states
-<!--SR:!2026-11-11,8,250--> 
+<!--SR:!2026-12-03,21,250--> 
 
 What does the Fermi-Dirac function f(E) represent?
 ?
 The probability that a state at energy E is occupied by an electron.
-<!--SR:!2026-11-09,5,230-->
+<!--SR:!2026-11-25,13,230-->
 
 What is the formula for the Fermi-Dirac statistics function?
 ?
 $$
 f(E) = \frac{1}{e^{\frac{(E - E_F)}{kT}} + 1}
 $$
-<!--SR:!2026-11-10,2,190-->
+<!--SR:!2026-11-16,4,190-->
 
 In the Fermi-Dirac function, what is f(E) if E == E_F, for T>0?
 ?
@@ -207,28 +207,28 @@ $$
 = 2 \\[10pt]
 \therefore f(E) = 1/2 \\[10pt]
 $$£
-<!--SR:!2026-11-12,9,250-->
+<!--SR:!2026-12-04,22,250-->
 
 
 In the Fermi-Dirac function, what happens to f(E) when E < E_F?
 ?
 f(E) -> 1, the state is essentially full
-<!--SR:!2026-11-12,4,210-->
+<!--SR:!2026-11-14,2,190-->
 
 In the Fermi-Dirac function, what happens to f(E) when E > E_F?
 ?
 f(E) -> 0, the state is essentially unoccupied
-<!--SR:!2026-11-10,2,170--> 
+<!--SR:!2026-11-13,1,150--> 
 
 In the Fermi-Dirac function, what does the graph look like when T = 0?
 ?
 Completely sheer drop from 1 (when below E_F) and 0 (when greater than E_F)
-<!--SR:!2026-11-10,7,250-->
+<!--SR:!2026-11-30,18,250-->
 
 In the Fermi-Dirac function, what happens when T is increasing?
 ?
 The function curve becomes increasingly more smooth
-<!--SR:!2026-11-12,9,250-->
+<!--SR:!2026-12-06,24,250-->
 
 In the Fermi-Dirac function, show that f(E) = 1/2 at E = E_K
 ?

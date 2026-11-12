@@ -1,2 +1,2 @@
 
-[[Boolean Simplification]]
+[[Digital Electronics]]

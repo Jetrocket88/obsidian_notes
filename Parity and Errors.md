@@ -48,7 +48,7 @@ What are the three ways we might correct errors?
 Automatic Repeat Requests (ARQ)
 Forward Error Correction (FEC)
 Hybrid (ARQ)
-<!--SR:!2026-11-11,3,170-->
+<!--SR:!2026-11-17,5,170-->
 
 How does Automatic Repeat Request work to correct errors?
 ?
@@ -62,7 +62,7 @@ What are the three types of ARQ?
 Stop and Wait
 Go-Back-N
 Selective Repeat
-<!--SR:!2026-11-10,5,230-->
+<!--SR:!2026-11-24,12,230-->
 
 How does Stop and Wait ARQ work?
 ?
@@ -96,12 +96,12 @@ What are some of the main points of Forward Error Correction?
 No resending is required (backchannel)
 They have a limit on the maximum quantity of errors that can be successfully corrected
 In the event of no-errors, we still had to transmit lots of redundant info
-<!--SR:!2026-11-12,4,210-->
+<!--SR:!2026-11-20,8,210-->
 
 How do Hybrid Schemes work?
 ?
 They use a mix of FEC and ARQ to save on the amount of redundant data being sent, while providing a fallback when error correction fails.
-<!--SR:!2026-11-12,4,210-->
+<!--SR:!2026-11-25,13,230-->
 
 
 
