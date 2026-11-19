@@ -86,7 +86,7 @@ What is the equation for the charge stored in a capacitor? (steady state)
 $$
 Q = CV
 $$
-<!--SR:!2026-11-17,5,250-->
+<!--SR:!2026-12-02,13,250-->
 
 What is the time sensitive equation for the current flowing through a capacitor?
 ?

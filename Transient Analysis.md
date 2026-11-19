@@ -3,11 +3,18 @@ First order circuit -> One capacitor or one inductor
 Only one energy storage component 
 Equations are given by first order differential equations
 
+
+#flashcards/eee/circuit_theory 
+
+What are the steps for transient analysis?
+?
 1. Reduce circuit into simple form
 2. Define v and i directions for C or L, note initial conditions
 		2.1. No charge in capacitor if t == 0
 3. Write template solutions
 4. Kind $K_1$  from new steady state
+<!--SR:!2026-11-22,3,250-->
+
 
 $$
 V_S - iR - v = 0 \\[13pt]
@@ -29,7 +36,17 @@ Which means that a capacitors voltage will approach $V_s$ so eventually the pote
 
 Exponential part is the same when working out transient current and voltage
 
+What do capacitors start as and tend towards?
+?
 Capacitors start as short circuits and tend towards an open circuit
-Inductors start as open circuits and tend towards short circuits
+<!--SR:!2026-11-22,3,250-->
 
+What do inductors start as and tend towards?
+?
+Inductors start as open circuits and tend towards short circuits
+<!--SR:!2026-11-22,3,250-->
+
+What does the time constant do?
+?
 The time constant describes the rate at which the exponential function decays. This is useful if you want to control the speed of response of the circuit.
+<!--SR:!2026-11-22,3,250-->

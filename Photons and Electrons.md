@@ -18,7 +18,7 @@ $$
 E = hf \\[12pt]
 h = 6.626 \times 10^-34js
 $$
-<!--SR:!2026-11-14,2,230-->
+<!--SR:!2026-11-26,7,250-->
 
 What is the equation that relates the speed of light to a waves frequency and wavelength?
 ?
@@ -34,7 +34,7 @@ p = \frac{h}{\lambda}
 $$
 Block and absorb a beam of light -> absorbing momentum
 Radiation exerts a force -> radiation pressure
-<!--SR:!2026-11-15,3,150-->
+<!--SR:!2026-11-24,5,150-->
 
 
 
