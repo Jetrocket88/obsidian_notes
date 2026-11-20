@@ -11,7 +11,7 @@ What is a sequential circuit?
 ?
 Is where one the output depends on both when the inputs change and what state the system was previously in
 Basically state driven
-<!--SR:!2026-11-15,7,250-->
+<!--SR:!2026-12-03,18,250-->
 
 How many bits per input can a Half-Adder add?
 ?

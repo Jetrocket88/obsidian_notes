@@ -4,7 +4,7 @@
 What happens to electrons in a covalent bond?
 ?
 They are shared
-<!--SR:!2026-11-13,10,270-->
+<!--SR:!2026-12-11,26,270-->
 
 Electrons have a low mass, how does this affect their movement?
 ?
@@ -56,7 +56,7 @@ B is the magnetic field
 v is speed (m/s)
 theta is the angle between the velocity and the magnetic field
 The resultant force is perpendicular to v and B
-<!--SR:!2026-11-15,3,210-->
+<!--SR:!2026-11-21,6,210-->
 
 What does theta represent in this equation?
 $$
@@ -77,7 +77,7 @@ The resultant force is perpendicular to B and v.
 What does coulomb's law describe?
 ?
 It describes the electrostatic interaction between two charged particles.
-<!--SR:!2026-11-15,7,190--> 
+<!--SR:!2026-11-29,14,190--> 
 
 What is the equation for Coulomb's Law?
 ?
@@ -115,7 +115,7 @@ What is the second theme of Quantum Theory? Relating to the position of particle
 ?
 At the atomic level, we don't 'know' where anything is, only the probability that it might exist at
 that certain space.
-<!--SR:!2026-11-14,2,230-->
+<!--SR:!2026-11-20,5,230-->
 
 What is the name of the function that tells us where a particle might be?
 ?
@@ -172,12 +172,12 @@ The main energy level or shell in which the electron resides, larger values corr
 What is the angular quantum number?
 ?
 Represents the shape or subshell of an electron's orbital
-<!--SR:!2026-11-15,3,150-->
+<!--SR:!2026-11-20,5,150-->
 
 What is the magnetic quantum number?
 ?
 The orientation of the orbital in space
-<!--SR:!2026-11-15,3,150-->
+<!--SR:!2026-11-20,5,150-->
 
 What is the spin quantum number?
 ?
@@ -213,12 +213,12 @@ $$£
 In the Fermi-Dirac function, what happens to f(E) when E < E_F?
 ?
 f(E) -> 1, the state is essentially full
-<!--SR:!2026-11-14,2,190-->
+<!--SR:!2026-11-19,4,190-->
 
 In the Fermi-Dirac function, what happens to f(E) when E > E_F?
 ?
 f(E) -> 0, the state is essentially unoccupied
-<!--SR:!2026-11-13,1,150--> 
+<!--SR:!2026-11-17,2,150--> 
 
 In the Fermi-Dirac function, what does the graph look like when T = 0?
 ?
@@ -240,7 +240,7 @@ $$
 = 2 \\[10pt]
 \therefore f(E) = 1/2 \\[10pt]
 $$
-<!--SR:!2026-11-14,11,270-->
+<!--SR:!2026-12-15,30,270-->
 
 
 
