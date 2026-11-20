@@ -4,7 +4,11 @@
 What happens to electrons in a covalent bond?
 ?
 They are shared
+<<<<<<< HEAD
 <!--SR:!2026-12-11,26,270-->
+=======
+<!--SR:!2026-12-15,26,270-->
+>>>>>>> origin/master
 
 Electrons have a low mass, how does this affect their movement?
 ?
@@ -23,7 +27,7 @@ $$
 \frac{\hbar}{2} \\[13pt]
 \hbar = \frac{h}{2\pi}
 $$
-<!--SR:!2026-11-16,4,190-->
+<!--SR:!2026-11-28,9,190-->
 
 What is the equation of force in an electric field?
 ?
@@ -56,7 +60,11 @@ B is the magnetic field
 v is speed (m/s)
 theta is the angle between the velocity and the magnetic field
 The resultant force is perpendicular to v and B
+<<<<<<< HEAD
 <!--SR:!2026-11-21,6,210-->
+=======
+<!--SR:!2026-11-25,6,210-->
+>>>>>>> origin/master
 
 What does theta represent in this equation?
 $$
@@ -64,7 +72,7 @@ F = qvB\sin(\theta)
 $$
 ?
 theta is the angle between the velocity and the magnetic field (v and B)
-<!--SR:!2026-11-19,7,210-->
+<!--SR:!2026-12-04,15,210-->
 
 What is the angle between the resultant force of this equation?
 $$
@@ -77,7 +85,11 @@ The resultant force is perpendicular to B and v.
 What does coulomb's law describe?
 ?
 It describes the electrostatic interaction between two charged particles.
+<<<<<<< HEAD
 <!--SR:!2026-11-29,14,190--> 
+=======
+<!--SR:!2026-12-03,14,190--> 
+>>>>>>> origin/master
 
 What is the equation for Coulomb's Law?
 ?
@@ -108,14 +120,18 @@ What is one of the first themes of Quantum Theory?
 ?
 Everything can be quantised.
 light, energy, momentum, electric charge
-<!--SR:!2026-11-19,11,230-->
+<!--SR:!2026-12-14,25,230-->
 
 
 What is the second theme of Quantum Theory? Relating to the position of particles
 ?
 At the atomic level, we don't 'know' where anything is, only the probability that it might exist at
 that certain space.
+<<<<<<< HEAD
 <!--SR:!2026-11-20,5,230-->
+=======
+<!--SR:!2026-11-24,5,230-->
+>>>>>>> origin/master
 
 What is the name of the function that tells us where a particle might be?
 ?
@@ -130,7 +146,7 @@ Ground state
 When an electron's energy level changes, what changes about it's position?
 ?
 It's wavefunction changes
-<!--SR:!2026-11-19,7,210-->
+<!--SR:!2026-12-03,14,210-->
 
 Fermions are one of the two primary classes of subatomic particles, what is the other type?
 ?
@@ -145,7 +161,7 @@ Fermions.
 What are the specific quantum properties that fermions have?
 ?
 Fermi-Dirac statistics
-<!--SR:!2026-11-16,8,210-->
+<!--SR:!2026-12-07,18,210-->
 
 What is the Pauli Exclusion Principle?
 ?
@@ -167,17 +183,25 @@ Principle, Angular, Magnetic, Spin
 What is the principle quantum number?
 ?
 The main energy level or shell in which the electron resides, larger values correspond with being further from the nucleus.
-<!--SR:!2026-11-16,4,230-->
+<!--SR:!2026-11-29,10,230-->
 
 What is the angular quantum number?
 ?
 Represents the shape or subshell of an electron's orbital
+<<<<<<< HEAD
 <!--SR:!2026-11-20,5,150-->
+=======
+<!--SR:!2026-11-24,5,150-->
+>>>>>>> origin/master
 
 What is the magnetic quantum number?
 ?
 The orientation of the orbital in space
+<<<<<<< HEAD
 <!--SR:!2026-11-20,5,150-->
+=======
+<!--SR:!2026-11-24,5,150-->
+>>>>>>> origin/master
 
 What is the spin quantum number?
 ?
@@ -194,7 +218,7 @@ What is the formula for the Fermi-Dirac statistics function?
 $$
 f(E) = \frac{1}{e^{\frac{(E - E_F)}{kT}} + 1}
 $$
-<!--SR:!2026-11-16,4,190-->
+<!--SR:!2026-11-27,8,190-->
 
 In the Fermi-Dirac function, what is f(E) if E == E_F, for T>0?
 ?
@@ -213,12 +237,20 @@ $$£
 In the Fermi-Dirac function, what happens to f(E) when E < E_F?
 ?
 f(E) -> 1, the state is essentially full
+<<<<<<< HEAD
 <!--SR:!2026-11-19,4,190-->
+=======
+<!--SR:!2026-11-23,4,190-->
+>>>>>>> origin/master
 
 In the Fermi-Dirac function, what happens to f(E) when E > E_F?
 ?
 f(E) -> 0, the state is essentially unoccupied
+<<<<<<< HEAD
 <!--SR:!2026-11-17,2,150--> 
+=======
+<!--SR:!2026-11-21,2,150--> 
+>>>>>>> origin/master
 
 In the Fermi-Dirac function, what does the graph look like when T = 0?
 ?
@@ -240,7 +272,11 @@ $$
 = 2 \\[10pt]
 \therefore f(E) = 1/2 \\[10pt]
 $$
+<<<<<<< HEAD
 <!--SR:!2026-12-15,30,270-->
+=======
+<!--SR:!2026-12-20,31,270-->
+>>>>>>> origin/master
 
 
 
