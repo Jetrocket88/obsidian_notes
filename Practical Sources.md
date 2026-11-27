@@ -62,7 +62,7 @@ What is the equation for the load current of an non ideal current source?
 $$
 I_L = I_S - \frac{V_L}{R_L} \\[13pt]
 $$
-<!--SR:!2026-11-21,13,230-->
+<!--SR:!2027-01-08,42,250-->
 
 What is the main characteristic of a practical source compared to an idea source?
 ?
@@ -77,4 +77,4 @@ Because the voltage source has an internal resistance, when the current increase
 Why does the current output drop slightly of a practical current source when the load voltage increases?
 ?
 Because the current source has an internal resistance, when the voltage increases this causes the current draw from the internal resistance to increase, causing the output current to wane.
-<!--SR:!2026-11-23,23,250-->
+<!--SR:!2027-01-24,58,250-->

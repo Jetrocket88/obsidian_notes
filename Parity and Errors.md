@@ -19,10 +19,11 @@ What are the two parts to a parity system?
 ?
 Generator and Checker
 <<<<<<< HEAD
-<!--SR:!2026-11-26,11,210-->
+
 =======
-<!--SR:!2026-11-29,10,210-->
+
 >>>>>>> origin/master
+<!--SR:!2026-12-20,23,210-->
 
 Assuming even parity, what bit could we add to the end of this word?
 0100100
@@ -72,17 +73,18 @@ The receiver must first decide if there was a loss of data (error detection)
 If the transmitter does not receive an "OK" signal from the receiver, then the transmitter just sends
 it again. This just works by sending another packet or "frame" of data
 <<<<<<< HEAD
-<!--SR:!2026-11-26,11,230-->
+
 =======
-<!--SR:!2026-12-01,12,230-->
+
 >>>>>>> origin/master
+<!--SR:!2027-01-02,36,250-->
 
 What are the three types of ARQ?
 ?
 Stop and Wait
 Go-Back-N
 Selective Repeat
-<!--SR:!2026-11-24,12,230-->
+<!--SR:!2026-12-26,29,230-->
 
 How does Stop and Wait ARQ work?
 ?
@@ -114,22 +116,23 @@ Redundant information is added to the message or word.
 The redundant information often uses some sort of error-correcting code.
 The error-correcting code allows the receiver to detect and locate errors in the original information.
 <<<<<<< HEAD
-<!--SR:!2026-11-27,12,230-->
+
 =======
-<!--SR:!2026-12-06,17,250-->
+
 >>>>>>> origin/master
+<!--SR:!2027-01-05,39,250-->
 
 What are some of the main points of Forward Error Correction?
 ?
 No resending is required (backchannel)
 They have a limit on the maximum quantity of errors that can be successfully corrected
 In the event of no-errors, we still had to transmit lots of redundant info
-<!--SR:!2026-11-20,8,210-->
+<!--SR:!2026-12-22,25,230-->
 
 How do Hybrid Schemes work?
 ?
 They use a mix of FEC and ARQ to save on the amount of redundant data being sent, while providing a fallback when error correction fails.
-<!--SR:!2026-11-25,13,230-->
+<!--SR:!2027-01-07,41,250-->
 
 
 

@@ -79,7 +79,7 @@ What is the equation for the capacitance of a capacitor involving the area betwe
 $$
 C = \frac{\varepsilon_0\varepsilon_rA}{d}
 $$
-<!--SR:!2026-11-23,15,250-->
+<!--SR:!2027-01-04,38,250-->
 
 What is the equation for the charge stored in a capacitor? (steady state)
 ?
@@ -93,7 +93,7 @@ What is the time sensitive equation for the current flowing through a capacitor?
 $$
 i = C \frac{dv}{dt}
 $$
-<!--SR:!2026-11-24,16,250-->
+<!--SR:!2027-01-06,40,250-->
 
 What is the equation for total capacitance of capacitors connected in series?
 ?
@@ -136,7 +136,7 @@ What does it mean for a capacitor circuit to be "steady state?"
 ?
 This happens when the capacitor voltage has settled to a constant value and transient current has
 decayed to zero. Capital letters are used to represent steady state levels, as well as DC quantities.
-<!--SR:!2026-11-25,17,250-->
+<!--SR:!2027-01-09,43,250-->
 
 What is the convention for writing time varying quantities?
 ?
@@ -165,7 +165,7 @@ Once the capacitor has fully charged, what state is it said to be in?
 ?
 Steady state, with a constant change of voltage, so no current. Effectively an open circuit.
 Capacitor behaves like an open-circuit to DC (constant voltage)
-<!--SR:!2026-11-24,16,250-->
+<!--SR:!2027-01-22,56,270-->
 
 
 

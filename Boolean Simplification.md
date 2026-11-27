@@ -11,13 +11,13 @@ $$
 f = B + A\bar{C}\\[13pt]
 f = \bar{A}B\bar{C} + \bar{A}BC + A\bar{B}\bar{C} + AB\bar{C} + ABC
 $$
-<!--SR:!2026-11-23,11,230-->
+<!--SR:!2027-01-02,36,250-->
 
 What are the two properties about the canonical form?
 ?
 The form is unique for each boolean function
 All terms and expressions contain all variables
-<!--SR:!2026-11-27,15,250-->
+<!--SR:!2027-01-05,39,250-->
 
 What are the two examples of the canonical form that we care about?
 ?
@@ -64,10 +64,11 @@ How do we find the PoS from the truth table?
 2. Find the DeMorgan's inverse of these terms
 3. Multiply those terms together
 <<<<<<< HEAD
-<!--SR:!2026-11-27,12,230-->
+
 =======
-<!--SR:!2026-12-04,15,250-->
+
 >>>>>>> origin/master
+<!--SR:!2027-01-04,38,250-->
 
 How do we convert between SoP and PoS?
 ?
