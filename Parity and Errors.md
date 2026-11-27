@@ -4,11 +4,7 @@
 What is parity?
 ?
 Parity is a form of error checking in data, where an extra bit is added to a word to modify the number of 1's in the word
-<<<<<<< HEAD
 <!--SR:!2026-12-02,17,250-->
-=======
-<!--SR:!2026-12-07,18,250-->
->>>>>>> origin/master
 
 What are the two forms of parity?
 ?
@@ -18,22 +14,15 @@ Even parity and Odd parity
 What are the two parts to a parity system?
 ?
 Generator and Checker
-<<<<<<< HEAD
+<!--SR:!2026-12-01,4,270-->
 
-=======
-
->>>>>>> origin/master
 <!--SR:!2026-12-20,23,210-->
 
 Assuming even parity, what bit could we add to the end of this word?
 0100100
 ?
 0
-<<<<<<< HEAD
 <!--SR:!2026-12-02,17,250-->
-=======
-<!--SR:!2026-12-08,19,250-->
->>>>>>> origin/master
 
 Assuming even parity, what bit could we add to the end of this word?
 0101001
@@ -54,11 +43,7 @@ Two errors
 What is one of the main drawbacks of error correction?
 ?
 It always requires transmission or storage of redundant information
-<<<<<<< HEAD
 <!--SR:!2026-12-03,18,250-->
-=======
-<!--SR:!2026-12-07,18,250-->
->>>>>>> origin/master
 
 What are the three ways we might correct errors?
 ?
@@ -72,11 +57,8 @@ How does Automatic Repeat Request work to correct errors?
 The receiver must first decide if there was a loss of data (error detection)
 If the transmitter does not receive an "OK" signal from the receiver, then the transmitter just sends
 it again. This just works by sending another packet or "frame" of data
-<<<<<<< HEAD
+<!--SR:!2026-12-01,4,270-->
 
-=======
-
->>>>>>> origin/master
 <!--SR:!2027-01-02,36,250-->
 
 What are the three types of ARQ?
@@ -98,11 +80,7 @@ Transmits multiple frames in one Window of pre-determined size, The receiver the
 and identifies the last frame of the group that was received correctly. The transmitter then winds
 back and then started from that last correctly received frame.
 (i.e. Send a decent amount and then rewind from last correct)
-<<<<<<< HEAD
 <!--SR:!2026-11-28,13,230-->
-=======
-<!--SR:!2026-11-30,11,230-->
->>>>>>> origin/master
 
 How does Selective Repeat ARQ work?
 The transmitter sends multiple frames in Windows, even in cases of error. The receiver selectively
@@ -115,11 +93,8 @@ How does Forward Error Correction work?
 Redundant information is added to the message or word.
 The redundant information often uses some sort of error-correcting code.
 The error-correcting code allows the receiver to detect and locate errors in the original information.
-<<<<<<< HEAD
+<!--SR:!2026-12-01,4,270-->
 
-=======
-
->>>>>>> origin/master
 <!--SR:!2027-01-05,39,250-->
 
 What are some of the main points of Forward Error Correction?

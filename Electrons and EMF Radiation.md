@@ -4,11 +4,7 @@
 What happens to electrons in a covalent bond?
 ?
 They are shared
-<<<<<<< HEAD
 <!--SR:!2026-12-11,26,270-->
-=======
-<!--SR:!2026-12-15,26,270-->
->>>>>>> origin/master
 
 Electrons have a low mass, how does this affect their movement?
 ?
@@ -60,11 +56,8 @@ B is the magnetic field
 v is speed (m/s)
 theta is the angle between the velocity and the magnetic field
 The resultant force is perpendicular to v and B
-<<<<<<< HEAD
+<!--SR:!2026-12-01,4,270-->
 
-=======
-
->>>>>>> origin/master
 <!--SR:!2026-12-16,19,230-->
 
 What does theta represent in this equation?
@@ -86,11 +79,7 @@ The resultant force is perpendicular to B and v.
 What does coulomb's law describe?
 ?
 It describes the electrostatic interaction between two charged particles.
-<<<<<<< HEAD
 <!--SR:!2026-11-29,14,190--> 
-=======
-<!--SR:!2026-12-03,14,190--> 
->>>>>>> origin/master
 
 What is the equation for Coulomb's Law?
 ?
@@ -128,11 +117,8 @@ What is the second theme of Quantum Theory? Relating to the position of particle
 ?
 At the atomic level, we don't 'know' where anything is, only the probability that it might exist at
 that certain space.
-<<<<<<< HEAD
+<!--SR:!2026-12-01,4,270-->
 
-=======
-
->>>>>>> origin/master
 <!--SR:!2026-12-08,11,230-->
 
 What is the name of the function that tells us where a particle might be?
@@ -190,21 +176,15 @@ The main energy level or shell in which the electron resides, larger values corr
 What is the angular quantum number?
 ?
 Represents the shape or subshell of an electron's orbital
-<<<<<<< HEAD
+<!--SR:!2026-12-01,4,270-->
 
-=======
-
->>>>>>> origin/master
 <!--SR:!2026-12-06,9,150-->
 
 What is the magnetic quantum number?
 ?
 The orientation of the orbital in space
-<<<<<<< HEAD
+<!--SR:!2026-12-01,4,270-->
 
-=======
-
->>>>>>> origin/master
 <!--SR:!2026-12-05,8,150-->
 
 What is the spin quantum number?
@@ -241,21 +221,15 @@ $$£
 In the Fermi-Dirac function, what happens to f(E) when E < E_F?
 ?
 f(E) -> 1, the state is essentially full
-<<<<<<< HEAD
+<!--SR:!2026-12-01,4,270-->
 
-=======
-
->>>>>>> origin/master
 <!--SR:!2026-12-05,8,190-->
 
 In the Fermi-Dirac function, what happens to f(E) when E > E_F?
 ?
 f(E) -> 0, the state is essentially unoccupied
-<<<<<<< HEAD
+<!--SR:!2026-12-01,4,270-->
 
-=======
-
->>>>>>> origin/master
 <!--SR:!2026-12-01,4,170-->
 
 In the Fermi-Dirac function, what does the graph look like when T = 0?
@@ -278,11 +252,7 @@ $$
 = 2 \\[10pt]
 \therefore f(E) = 1/2 \\[10pt]
 $$
-<<<<<<< HEAD
 <!--SR:!2026-12-15,30,270-->
-=======
-<!--SR:!2026-12-20,31,270-->
->>>>>>> origin/master
 
 
 
