@@ -19,7 +19,7 @@ What kind of spin does an electron have?
 ?
 Spin-1/2 particle
 It has an intrinsic angular momentum
-<!--SR:!2026-11-21,13,230-->
+<!--SR:!2026-12-22,30,230-->
 
 What is the formula for the intrinsic angular momentum for an electron?
 ?
@@ -37,17 +37,17 @@ $$
 F Force (N)
 q charge (c)
 E electric field
-<!--SR:!2026-11-21,9,190--> 
+<!--SR:!2026-12-09,17,190--> 
 
 What is the definition for an electric field?
 ?
 Electric fields describe the force experience by a stationary electrically charged particle in space.
-<!--SR:!2026-11-21,9,190-->
+<!--SR:!2026-12-10,18,190-->
 
 What is the definition for a magnetic field?
 ?
 Magnetic fields describe the force experienced by a moving charged particle in space
-<!--SR:!2026-11-21,13,230-->
+<!--SR:!2026-12-22,30,230-->
 
 What is the equation of force in a magnetic field?
 ?
@@ -61,10 +61,11 @@ v is speed (m/s)
 theta is the angle between the velocity and the magnetic field
 The resultant force is perpendicular to v and B
 <<<<<<< HEAD
-<!--SR:!2026-11-21,6,210-->
+
 =======
-<!--SR:!2026-11-25,6,210-->
+
 >>>>>>> origin/master
+<!--SR:!2026-12-06,14,210-->
 
 What does theta represent in this equation?
 $$
@@ -103,7 +104,7 @@ Where, k is a constant,
 $$
 k = 8.99 \times10^9Nm^2/c^2
 $$
-<!--SR:!2026-11-20,8,190-->
+<!--SR:!2026-12-13,21,210-->
 
 
 What can electric fields be used to do to electrons?
@@ -128,10 +129,11 @@ What is the second theme of Quantum Theory? Relating to the position of particle
 At the atomic level, we don't 'know' where anything is, only the probability that it might exist at
 that certain space.
 <<<<<<< HEAD
-<!--SR:!2026-11-20,5,230-->
+
 =======
-<!--SR:!2026-11-24,5,230-->
+
 >>>>>>> origin/master
+<!--SR:!2026-12-04,12,230-->
 
 What is the name of the function that tells us where a particle might be?
 ?
@@ -175,7 +177,7 @@ What is the principle that says no fermions can occupy the same quantum states s
 The Pauli Exclusion Principle
 Two electrons in  an atom, for example, cannot have the same set of quantum numbers
 Consequently, they occupy different electron orbital or energy levels
-<!--SR:!2026-11-20,12,230-->
+<!--SR:!2026-12-20,28,230-->
 
 What are the quantum numbers in order?
 Principle, Angular, Magnetic, Spin
@@ -189,19 +191,21 @@ What is the angular quantum number?
 ?
 Represents the shape or subshell of an electron's orbital
 <<<<<<< HEAD
-<!--SR:!2026-11-20,5,150-->
+
 =======
-<!--SR:!2026-11-24,5,150-->
+
 >>>>>>> origin/master
+<!--SR:!2026-11-29,7,150-->
 
 What is the magnetic quantum number?
 ?
 The orientation of the orbital in space
 <<<<<<< HEAD
-<!--SR:!2026-11-20,5,150-->
+
 =======
-<!--SR:!2026-11-24,5,150-->
+
 >>>>>>> origin/master
+<!--SR:!2026-11-29,7,150-->
 
 What is the spin quantum number?
 ?
@@ -238,19 +242,21 @@ In the Fermi-Dirac function, what happens to f(E) when E < E_F?
 ?
 f(E) -> 1, the state is essentially full
 <<<<<<< HEAD
-<!--SR:!2026-11-19,4,190-->
+
 =======
-<!--SR:!2026-11-23,4,190-->
+
 >>>>>>> origin/master
+<!--SR:!2026-11-30,8,190-->
 
 In the Fermi-Dirac function, what happens to f(E) when E > E_F?
 ?
 f(E) -> 0, the state is essentially unoccupied
 <<<<<<< HEAD
-<!--SR:!2026-11-17,2,150--> 
+
 =======
-<!--SR:!2026-11-21,2,150--> 
+
 >>>>>>> origin/master
+<!--SR:!2026-11-25,3,150-->
 
 In the Fermi-Dirac function, what does the graph look like when T = 0?
 ?

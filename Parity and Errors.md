@@ -124,7 +124,7 @@ What are some of the main points of Forward Error Correction?
 No resending is required (backchannel)
 They have a limit on the maximum quantity of errors that can be successfully corrected
 In the event of no-errors, we still had to transmit lots of redundant info
-<!--SR:!2026-11-20,8,210-->
+<!--SR:!2026-12-16,24,230-->
 
 How do Hybrid Schemes work?
 ?

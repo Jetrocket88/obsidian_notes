@@ -13,7 +13,7 @@ What are the steps for transient analysis?
 		2.1. No charge in capacitor if t == 0
 3. Write template solutions
 4. Kind $K_1$  from new steady state
-<!--SR:!2026-11-22,3,250-->
+<!--SR:!2026-12-01,9,250-->
 
 
 $$
@@ -39,14 +39,14 @@ Exponential part is the same when working out transient current and voltage
 What do capacitors start as and tend towards?
 ?
 Capacitors start as short circuits and tend towards an open circuit
-<!--SR:!2026-11-22,3,250-->
+<!--SR:!2026-11-30,8,250-->
 
 What do inductors start as and tend towards?
 ?
 Inductors start as open circuits and tend towards short circuits
-<!--SR:!2026-11-22,3,250-->
+<!--SR:!2026-11-29,7,250-->
 
 What does the time constant do?
 ?
 The time constant describes the rate at which the exponential function decays. This is useful if you want to control the speed of response of the circuit.
-<!--SR:!2026-11-22,3,250-->
+<!--SR:!2026-11-30,8,250-->

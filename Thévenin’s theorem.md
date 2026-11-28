@@ -63,6 +63,6 @@ What are the steps for calculating the Thevnin Equivalent circuit?
 What is Thevnin's Theorem?
 ?
 Any complicated linear circuit can be simplified into an equivalent circuit comprising only of one source and one resistor.
-<!--SR:!2026-11-20,20,250-->
+<!--SR:!2027-01-31,70,270-->
 
 
