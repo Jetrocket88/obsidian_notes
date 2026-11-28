@@ -16,8 +16,6 @@ What are the two parts to a parity system?
 Generator and Checker
 <!--SR:!2026-12-01,4,270-->
 
-<!--SR:!2026-12-20,23,210-->
-
 Assuming even parity, what bit could we add to the end of this word?
 0100100
 ?
@@ -59,8 +57,6 @@ If the transmitter does not receive an "OK" signal from the receiver, then the t
 it again. This just works by sending another packet or "frame" of data
 <!--SR:!2026-12-01,4,270-->
 
-<!--SR:!2027-01-02,36,250-->
-
 What are the three types of ARQ?
 ?
 Stop and Wait
@@ -95,18 +91,12 @@ The redundant information often uses some sort of error-correcting code.
 The error-correcting code allows the receiver to detect and locate errors in the original information.
 <!--SR:!2026-12-01,4,270-->
 
-<!--SR:!2027-01-05,39,250-->
-
 What are some of the main points of Forward Error Correction?
 ?
 No resending is required (backchannel)
 They have a limit on the maximum quantity of errors that can be successfully corrected
 In the event of no-errors, we still had to transmit lots of redundant info
-<<<<<<< HEAD
 <!--SR:!2026-12-16,24,230-->
-=======
-<!--SR:!2026-12-22,25,230-->
->>>>>>> origin/master
 
 How do Hybrid Schemes work?
 ?

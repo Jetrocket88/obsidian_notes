@@ -62,11 +62,7 @@ What is the equation for the load current of an non ideal current source?
 $$
 I_L = I_S - \frac{V_L}{R_L} \\[13pt]
 $$
-<<<<<<< HEAD
 <!--SR:!2027-01-02,41,250-->
-=======
-<!--SR:!2027-01-08,42,250-->
->>>>>>> origin/master
 
 What is the main characteristic of a practical source compared to an idea source?
 ?
