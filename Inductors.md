@@ -17,4 +17,7 @@ $$
 Inductors in series and parallel work the same as resistors (series and parallel rules).
 
 
-
+#flashcards/eee/circuit_theory 
+What is the voltage in an inductor equation?
+?
+$$ v = L\frac{di}{dt} $$
