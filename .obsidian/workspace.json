@@ -11,10 +11,14 @@
             "id": "60fee5d1e27ead80",
             "type": "leaf",
             "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Graph view"
+              "type": "markdown",
+              "state": {
+                "file": "Mechatronics.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Mechatronics"
             }
           }
         ]
@@ -80,8 +84,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "right": {
     "id": "516c7519b7ab4a33",
@@ -196,8 +199,9 @@
       "obsidian-spaced-repetition:Review flashcards": false
     }
   },
-  "active": "60fee5d1e27ead80",
+  "active": "291e66f951798310",
   "lastOpenFiles": [
+    "Mechatronics.md",
     "Inductors.md",
     "Transient Analysis.md",
     "Multiple Terminal Devices.md",

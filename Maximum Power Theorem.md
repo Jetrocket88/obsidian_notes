@@ -30,6 +30,10 @@ $$
 How do we prove the maximum power theorem?
 ?
 To determine the value of RL that maximises load power, PL must be differentiated with respect to RL and set to zero.
+<<<<<<< HEAD
 <!--SR:!2026-12-20,28,230-->
+=======
+<!--SR:!2026-12-24,27,230-->
+>>>>>>> origin/master
 
 
